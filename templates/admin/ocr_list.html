@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Trabajos OCR</h2>
+<table>
+<thead><tr><th>ID</th><th>Archivo</th><th>Estado</th><th>Acciones</th></tr></thead>
+<tbody>
+{% for job in jobs %}
+  <tr>
+    <td>{{ job.id }}</td>
+    <td>{{ job.filename }}</td>
+    <td>{{ job.status }}</td>
+    <td><a href="#">Ver</a></td>
+  </tr>
+{% endfor %}
+</tbody>
+</table>
+{% endblock %}

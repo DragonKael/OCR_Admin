@@ -1,0 +1,11 @@
+Flask>=2.0
+gunicorn
+psycopg2-binary
+sqlalchemy
+alembic
+python-dotenv
+celery
+redis
+pytesseract
+pillow
+watchdog
